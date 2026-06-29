@@ -1,0 +1,18 @@
+canonical_identifier: bkk:krp/KR3ea057/jc/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 跋難經古義家大人歷年講書之暇折中諸家獨斷為說先是庚辰之春將竣上木之事不圖羅祝融氏之災半已烏有嗣後稍稍起草今北復舊然大人為業奔走四方不遑寧處故託門人泉春安再三校正不佞仲實與焉檢閱已竣乃請父執山公介淨書剞劂告成因述其事以謝遲滯之罪云壬辰冬十月男仲實識
+  hash: sha256:48b16899b6ed10c6ff50e0d5b8bfb264b0c4765304eb6bb901e73df3d6a1607e
+  markers:
+  - {type: 'tls:head', offset: 0, content: '', id: KR3ea057_jc_000-d7.h1s1}
+metadata:
+  title: 難經古義
+  edition:
+    short: jc
+  source:
+    repository: tls-texts
+    path: data/tls/KR3ea057.xml
+hash: sha256:044de618bca93ca4f5a6f3a5594898a6a6bac0c19d615b84606dd15d13ae652e
