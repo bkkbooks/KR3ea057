@@ -17,14 +17,14 @@ metadata:
     short: bkk
 assets:
   parts:
-  - {seq: 0, filename: KR3ea057_000.yaml, hash: 'sha256:569dfc9de34e9ef49307fbc0b97200c93839314e801d4fa208b56c9a1383e082'}
-  - {seq: 1, filename: KR3ea057_001.yaml, hash: 'sha256:a8f5d644d2fa2d9de582ad011406c1d0a7003ba4fc786c5949c0c9aaddc9d7f3'}
-  - {seq: 3, filename: KR3ea057_003.yaml, hash: 'sha256:603f49016f08098cc07d1bdef44b1604979d22fc3d1a34554b535f17e71403ca'}
-  - {seq: 0, filename: KR3ea057_000.yaml, hash: 'sha256:569dfc9de34e9ef49307fbc0b97200c93839314e801d4fa208b56c9a1383e082'}
+  - {seq: 0, filename: KR3ea057_000.yaml, hash: 'sha256:044de618bca93ca4f5a6f3a5594898a6a6bac0c19d615b84606dd15d13ae652e'}
+  - {seq: 1, filename: KR3ea057_001.yaml, hash: 'sha256:0c55c0f9c69c6484dd784cd18073f3b373302c0b45842605206fa075784327e4'}
+  - {seq: 3, filename: KR3ea057_003.yaml, hash: 'sha256:5d133122405782751bbc93a41fa447a433124d7d7bda0ea358cd90bdbcf8985d'}
+  - {seq: 0, filename: KR3ea057_000.yaml, hash: 'sha256:044de618bca93ca4f5a6f3a5594898a6a6bac0c19d615b84606dd15d13ae652e'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR3ea057_000.markers.yaml, hash: 'sha256:e066ca8463fde3abde1e2d15bb668d1beb95fdd15cbe7aa253bbeb415dfba9a6'}
-  - {seq: 1, role: markers, filename: assets/KR3ea057_001.markers.yaml, hash: 'sha256:aa22689e06abc01a97f1469ce26952c5db5469172f1c95600009069d36fcbf95'}
-  - {seq: 3, role: markers, filename: assets/KR3ea057_003.markers.yaml, hash: 'sha256:6e0875bd657e02e75bc60a2b0e209f76fdeada3690c9c3509bee168570299abc'}
+  - {seq: 0, role: markers, filename: assets/KR3ea057_000.markers.yaml, hash: 'sha256:be52fbd6a5b60e6d40f1bee7f2fc1bb9c8a1988889936920c3acae4c409d5a83'}
+  - {seq: 1, role: markers, filename: assets/KR3ea057_001.markers.yaml, hash: 'sha256:bc0208840f0267933f3ff53f35f85bdd71ba8dd4d4970bf79fdf6f4f5aaf0800'}
+  - {seq: 3, role: markers, filename: assets/KR3ea057_003.markers.yaml, hash: 'sha256:f141b120ec1dbd54f2b37015dddcb916e93fb2cf8f76432d4042b3ee333c2774'}
 table_of_contents:
 - ref:
     seq: 0
@@ -86,7 +86,4 @@ table_of_contents:
   label: 跋
   type: section
   level: 1
-hash: sha256:1691dbc0ffe7816a4fbdbe0829c7f067089326bb9060dffd5f1356dd3759b198
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:7ca7a8fcddb3da163e54cd892d3507acd00b43793cb38e7afc3f8049bc0ba17b
